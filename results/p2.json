@@ -1,0 +1,488 @@
+{
+  "N": 1032,
+  "M": 6192,
+  "B": 100,
+  "T": 2025,
+  "ks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "reliable_ks": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "k_deepest_reliable": 6,
+  "verdict_P2a": "rejected (no change)",
+  "n_relabelings": 3003,
+  "alpha": {
+    "pre": 0.6252690313428323,
+    "post": 0.5420231933890435
+  },
+  "beta": {
+    "pre": 0.6479088775715303,
+    "post": 0.6626014386936024
+  },
+  "c": {
+    "2": {
+      "pre": 0.011471253229974152,
+      "post": 0.008496447028423776
+    },
+    "3": {
+      "pre": 0.03427325581395349,
+      "post": 0.033368863049095615
+    },
+    "4": {
+      "pre": 0.07134689922480619,
+      "post": 0.07165374677002585
+    },
+    "5": {
+      "pre": 0.15144056847545215,
+      "post": 0.18256136950904397
+    },
+    "6": {
+      "pre": 0.2815439276485787,
+      "post": 0.3269282945736435
+    },
+    "8": {
+      "pre": 0.5602212532299745,
+      "post": 0.5868217054263571
+    },
+    "10": {
+      "pre": 0.7423239664082696,
+      "post": 0.7384318475452205
+    }
+  },
+  "detail": {
+    "2": {
+      "alpha": {
+        "delta": 0.3346039253060563,
+        "lo": 0.25706393244593395,
+        "hi": 0.4271055430554147,
+        "p_perm": 0.01098901098901099,
+        "sign_stable": true,
+        "significant": true,
+        "direction": "converge"
+      },
+      "beta": {
+        "delta": -0.12085080845929985,
+        "lo": -0.16420102722305552,
+        "hi": -0.07044598952746528,
+        "p_perm": 0.007659007659007659,
+        "sign_stable": true,
+        "significant": true,
+        "direction": "converge"
+      }
+    },
+    "3": {
+      "alpha": {
+        "delta": -0.15238624215480187,
+        "lo": -0.21414712852567316,
+        "hi": -0.10390095580248057,
+        "p_perm": 0.002664002664002664,
+        "sign_stable": true,
+        "significant": true,
+        "direction": "diversify"
+      },
+      "beta": {
+        "delta": -0.08736752647630858,
+        "lo": -0.12413302079831726,
+        "hi": -0.06133650557001774,
+        "p_perm": 0.014985014985014986,
+        "sign_stable": true,
+        "significant": true,
+        "direction": "converge"
+      }
+    },
+    "4": {
+      "alpha": {
+        "delta": -0.13444323286096052,
+        "lo": -0.1700305034503212,
+        "hi": -0.1043878618255875,
+        "p_perm": 0.001998001998001998,
+        "sign_stable": true,
+        "significant": true,
+        "direction": "diversify"
+      },
+      "beta": {
+        "delta": -0.04668926828462913,
+        "lo": -0.0636353069468773,
+        "hi": -0.029369321415704686,
+        "p_perm": 0.023643023643023644,
+        "sign_stable": true,
+        "significant": true,
+        "direction": "converge"
+      }
+    },
+    "5": {
+      "alpha": {
+        "delta": -0.12407687408874171,
+        "lo": -0.1504469228240432,
+        "hi": -0.09039862510348495,
+        "p_perm": 0.04329004329004329,
+        "sign_stable": true,
+        "significant": true,
+        "direction": "diversify"
+      },
+      "beta": {
+        "delta": -0.010009973226444297,
+        "lo": -0.022940750198921507,
+        "hi": 0.001570354608156117,
+        "p_perm": 0.37096237096237095,
+        "sign_stable": false,
+        "significant": false,
+        "direction": "converge"
+      }
+    },
+    "6": {
+      "alpha": {
+        "delta": -0.0832458379537887,
+        "lo": -0.11467778311893721,
+        "hi": -0.0598076707057979,
+        "p_perm": 0.17649017649017648,
+        "sign_stable": true,
+        "significant": false,
+        "direction": "diversify"
+      },
+      "beta": {
+        "delta": 0.014692561122072283,
+        "lo": 0.003560923705117125,
+        "hi": 0.02458095360233097,
+        "p_perm": 0.19647019647019648,
+        "sign_stable": true,
+        "significant": false,
+        "direction": "diversify"
+      }
+    },
+    "8": {
+      "alpha": {
+        "delta": -0.050466331586499734,
+        "lo": -0.09648515755470372,
+        "hi": -0.009180789500447591,
+        "p_perm": 0.12254412254412254,
+        "sign_stable": true,
+        "significant": false,
+        "direction": "diversify"
+      },
+      "beta": {
+        "delta": 0.01272751270311185,
+        "lo": 0.005364477817149363,
+        "hi": 0.018959549973152627,
+        "p_perm": 0.1694971694971695,
+        "sign_stable": true,
+        "significant": false,
+        "direction": "diversify"
+      }
+    },
+    "10": {
+      "alpha": {
+        "delta": -0.016434374543721306,
+        "lo": -0.06578562324142354,
+        "hi": 0.029808959078480485,
+        "p_perm": 0.48984348984348985,
+        "sign_stable": true,
+        "significant": false,
+        "direction": "diversify"
+      },
+      "beta": {
+        "delta": -0.002082833063620666,
+        "lo": -0.006274798449003483,
+        "hi": 0.003389778796063589,
+        "p_perm": 0.8694638694638694,
+        "sign_stable": false,
+        "significant": false,
+        "direction": "converge"
+      }
+    }
+  },
+  "seconds": 280.1,
+  "P2b": {
+    "windows": [
+      "1–30",
+      "31–80",
+      "81–150",
+      "151–250"
+    ],
+    "tokens_per_window": [
+      167184,
+      278372,
+      369196,
+      303538
+    ],
+    "n_valid_3x3_classes": 1107,
+    "B": 30,
+    "n_relabelings": 3003,
+    "window_verdicts": {
+      "1–30": "rejected (convergence)",
+      "31–80": "mixed",
+      "81–150": "supported",
+      "151–250": "rejected (no change)"
+    },
+    "detail": {
+      "1–30": {
+        "saturated_beta": false,
+        "alpha_zm": {
+          "delta": 0.1445017540836454,
+          "lo": 0.12032680387296243,
+          "hi": 0.19617159369165094,
+          "p_perm": 0.008991008991008992,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        },
+        "beta_heaps": {
+          "delta": 0.005194032152406571,
+          "lo": -0.0016484353423031838,
+          "hi": 0.012854213039781192,
+          "p_perm": 0.2261072261072261,
+          "sign_stable": true,
+          "significant": false,
+          "used": true,
+          "direction": "diversify"
+        },
+        "H_mm": {
+          "delta": 0.10881118406973019,
+          "lo": 0.09194555059145718,
+          "hi": 0.12335054053149108,
+          "p_perm": 0.000333000333000333,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "diversify"
+        },
+        "alpha_zipf": {
+          "delta": -0.028977534256893363,
+          "lo": -0.032707864013323255,
+          "hi": -0.025314025059806206,
+          "p_perm": 0.000333000333000333,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "diversify"
+        }
+      },
+      "31–80": {
+        "saturated_beta": false,
+        "alpha_zm": {
+          "delta": 0.03982501664956566,
+          "lo": 0.03437624630890989,
+          "hi": 0.04616397067545491,
+          "p_perm": 0.000333000333000333,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        },
+        "beta_heaps": {
+          "delta": 0.005542743326407512,
+          "lo": 0.003137620036387845,
+          "hi": 0.008406091389561143,
+          "p_perm": 0.006327006327006327,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "diversify"
+        },
+        "H_mm": {
+          "delta": -0.06026239883377436,
+          "lo": -0.07424358047465873,
+          "hi": -0.04436687996344167,
+          "p_perm": 0.000666000666000666,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        },
+        "alpha_zipf": {
+          "delta": 0.007665059670065358,
+          "lo": 0.005866205204065844,
+          "hi": 0.009921315856506168,
+          "p_perm": 0.000999000999000999,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        }
+      },
+      "81–150": {
+        "saturated_beta": false,
+        "alpha_zm": {
+          "delta": -0.007224693994161013,
+          "lo": -0.01088959018929862,
+          "hi": -0.002184002490425847,
+          "p_perm": 0.03563103563103563,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "diversify"
+        },
+        "beta_heaps": {
+          "delta": 0.001941409911126125,
+          "lo": 0.0003852356664582245,
+          "hi": 0.0038029394480202927,
+          "p_perm": 0.1565101565101565,
+          "sign_stable": true,
+          "significant": false,
+          "used": true,
+          "direction": "diversify"
+        },
+        "H_mm": {
+          "delta": -0.08661750151842501,
+          "lo": -0.09678343480540255,
+          "hi": -0.07361423439956559,
+          "p_perm": 0.000333000333000333,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        },
+        "alpha_zipf": {
+          "delta": 0.01292582862831538,
+          "lo": 0.010874350334956318,
+          "hi": 0.015079119619538783,
+          "p_perm": 0.000333000333000333,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        }
+      },
+      "151–250": {
+        "saturated_beta": true,
+        "alpha_zm": {
+          "delta": -0.012105412420214538,
+          "lo": -0.022514932459053033,
+          "hi": 0.0004937021249827007,
+          "p_perm": 0.35664335664335667,
+          "sign_stable": true,
+          "significant": false,
+          "used": true,
+          "direction": "diversify"
+        },
+        "beta_heaps": {
+          "delta": 0.0034081237049957136,
+          "lo": 0.0023073958288835532,
+          "hi": 0.004750406518646403,
+          "p_perm": 0.001332001332001332,
+          "sign_stable": true,
+          "significant": false,
+          "used": false,
+          "direction": "diversify"
+        },
+        "H_mm": {
+          "delta": -0.04216209356806934,
+          "lo": -0.04992196060354961,
+          "hi": -0.030165198160264643,
+          "p_perm": 0.001332001332001332,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        },
+        "alpha_zipf": {
+          "delta": 0.011103736784746117,
+          "lo": 0.008839531776593187,
+          "hi": 0.013282470907811266,
+          "p_perm": 0.000333000333000333,
+          "sign_stable": true,
+          "significant": true,
+          "used": true,
+          "direction": "converge"
+        }
+      }
+    },
+    "alpha_zm": {
+      "1–30": {
+        "pre": 1.6240127958178932,
+        "post": 1.7685145499015387
+      },
+      "31–80": {
+        "pre": 1.5287550737449527,
+        "post": 1.5685800903945184
+      },
+      "81–150": {
+        "pre": 1.3380944863649764,
+        "post": 1.3308697923708153
+      },
+      "151–250": {
+        "pre": 1.2484499651841112,
+        "post": 1.2363445527638968
+      }
+    },
+    "beta": {
+      "1–30": {
+        "pre": 0.34951225859509705,
+        "post": 0.3547062907475037
+      },
+      "31–80": {
+        "pre": 0.2766603371195828,
+        "post": 0.28220308044599035
+      },
+      "81–150": {
+        "pre": 0.20715871493195948,
+        "post": 0.20910012484308554
+      },
+      "151–250": {
+        "pre": 0.1460123051870289,
+        "post": 0.14942042889202461
+      }
+    },
+    "H_mm": {
+      "1–30": {
+        "pre": 3.6646761998117174,
+        "post": 3.7734873838814473
+      },
+      "31–80": {
+        "pre": 5.848768086254795,
+        "post": 5.788505687421021
+      },
+      "81–150": {
+        "pre": 7.115346154704901,
+        "post": 7.0287286531864765
+      },
+      "151–250": {
+        "pre": 8.549153213715671,
+        "post": 8.5069911201476
+      }
+    },
+    "daic_per_token": {
+      "1–30": -0.005715154864552012,
+      "31–80": 0.08798700772054326,
+      "81–150": 0.09899468663160146,
+      "151–250": 0.1148825994864357
+    },
+    "seconds": 2.7
+  },
+  "verdict": "mixed",
+  "alpha_deep": {
+    "pre": 1.2484499651841112,
+    "post": 1.2363445527638968,
+    "window": "151–250"
+  },
+  "beta_deep": {
+    "pre": 0.1460123051870289,
+    "post": 0.14942042889202461,
+    "window": "151–250"
+  },
+  "verdict_pre_registered": "supported",
+  "verdict_notes": {
+    "holm_deep_tests": {
+      "81–150:alpha_zm": 0.1068931068931069,
+      "81–150:beta_heaps": 0.313020313020313,
+      "151–250:alpha_zm": 0.35664335664335667
+    },
+    "holm_robust": false,
+    "auxiliary_directions_deep": [
+      "converge"
+    ],
+    "contradicted": true
+  }
+}

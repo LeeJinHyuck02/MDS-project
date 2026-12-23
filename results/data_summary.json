@@ -1,0 +1,20 @@
+{
+  "sample": null,
+  "n_parsed": 98739,
+  "n_clean": 85989,
+  "n_boards_games": 30329,
+  "T_last_complete_year": 2025,
+  "n_per_year": 1032,
+  "n_per_year_bottleneck_year": 2013,
+  "min_clean_count_2010_T": 1290,
+  "duplicates_removed": 4500,
+  "duplicate_rate": 0.0497023382188891,
+  "illegal_removed": 34,
+  "illegal_rate": 0.0003952431326505702,
+  "illegal_kinds": {
+    "ko": 27,
+    "occupied": 5,
+    "suicide": 2
+  },
+  "seconds": 88.9
+}

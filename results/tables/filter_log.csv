@@ -1,0 +1,14 @@
+step,rule,n_before,n_removed,n_after
+0,parsed games,98739,0,98739
+1,board size != 19,98739,707,98032
+2,handicap (HA > 0 or AB/AW setup stones),98032,1469,96563
+2b,"excluded directories: unusual,ancient,other_sizes,AlphaGo,computer,training,ProAma,ProPairgo,handicap,misc",96563,3779,92784
+2c,"pair go (EV mentions pair, or '&' in a rank field)",92784,115,92669
+2d,amateur involved (ama / insei / kyu in BR or WR),92669,1509,91160
+3,date (DT year) missing or unparseable,91160,291,90869
+4,fewer than 50 moves,90869,304,90565
+5,AI player (name list in config),90565,26,90539
+6,"duplicate (date, black, white, first-50-moves hash)",90539,4222,86317
+6b,"duplicate (year, full move-sequence hash)",86317,278,86039
+7a,"first move not Black, or colours do not alternate",86039,16,86023
+7b,illegal move in replay (occupied / ko / suicide),86023,34,85989

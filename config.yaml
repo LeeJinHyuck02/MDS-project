@@ -1,0 +1,128 @@
+# Pipeline configuration. Every random draw is derived from `seed` via goera.config.rng_for.
+seed: 20261203
+source: B   # A = PAGE/PGD (unavailable: GitHub 404 on 2026-12-03), B = CWI collection
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  results: results
+  sample_data: data/sample      # --sample runs write under data/sample/<tag>/ and results/sample/<tag>/
+  sample_results: results/sample
+
+download:
+  url: https://homepages.cwi.nl/~aeb/go/games/games.tgz
+  filename: games.tgz
+  source_a_url: https://github.com/YifanGao00/The-Professional-Go-Dataset
+  n_header_print: 20
+  n_header_survey: 2000
+
+eras:
+  pre: [2010, 2015]
+  transition: [2016, 2017]
+  post_start: 2018
+  post_end: 2025            # last post year; auto = last complete year (see sampling.complete_year_frac)
+  early_post: [2018, 2020]  # Beheim "return" check: early vs late post
+  long_term: [1990, 2009]
+
+boundaries: [2016, 2017, 2018]   # post starts at b; pre is always 2010-2015; years in between dropped
+
+sampling:
+  n_per_year: auto          # auto = min(floor(n_frac * min yearly count over 2010..T), n_cap)
+  n_cap: 2000
+  n_frac: 0.8
+  min_year_games: 300       # stop rule at checkpoint 1
+  complete_year_frac: 0.8   # a year is complete if count >= frac * median(post years before it)
+  B: 100
+  n_boot_years: 10000
+
+p1:
+  k_max: 20
+  reliability_c: 0.5
+  lines_k: [1, 2, 3, 4, 6, 8]
+
+p2:
+  ks: [4, 6, 8, 10]
+  ks_table: [2, 3, 4, 5, 6, 8, 10]   # table and p2.json only; figures and robustness use ks
+  r_fit: 100
+  heaps_nmin: 1000
+  heaps_perms: 20
+  min_tail: 50
+  windows: [[1, 30], [31, 80], [81, 150], [151, 250]]
+
+p3:
+  n: 100
+  sigma: 1.5
+  sigmas: [1.0, 1.5, 2.0]
+  taus: [0.5, 1.0]
+  n_thresholds: 100
+  betti_quantiles: [0.005, 0.995]
+  n_perm_summary: 2000
+  n_perm_betti: 2000
+  w1_per_era: 300
+  n_perm_energy: 1000
+
+p4:
+  moves: [10, 20, 30, 50, 75, 100, 150]
+  min_moves: 150
+  n_splits: 5
+  n_repeats: 3
+  rf_trees: 500
+  prefix_k: 8
+  prefix_alpha: 1.0
+  importance_repeats: 10
+  phi_eps: 0.1
+
+filters:
+  board_size: 19
+  min_moves: 50
+  # top-level directories of the CWI archive that are not official professional games
+  # (decided after the header survey of scripts/00_download.py)
+  excluded_dirs: [unusual, ancient, other_sizes, AlphaGo, computer, training, ProAma, ProPairgo, handicap, misc]
+  # pair go: EV/GN mentions "pair", or a rank field lists two players ("1p & 9p")
+  pair_go_pattern: '(?i)pair'
+  pair_rank_pattern: '&'
+  # amateur / non-pro rank fields: "ama", "6d ama", "insei", kyu ranks
+  amateur_rank_pattern: '(?i)(ama|insei|kyu|\b\d+\s*k\b)'
+  # a rank field that confirms professional status (Np, Nd, or a title name); used for rank_pro_confirmed
+  pro_rank_pattern: '(?i)(\b\d+\s*[pd]\b|honinbo|meijin|kisei|judan|tengen|oza|gosei|ryusei|kakusei|saikyo|shinjin|tenzan|women|honorary|title|champion|cup)'
+  # player-collection directories: kept, but de-duplication prefers tournament-directory copies
+  player_dirs: [people, Cho_Chikun, Go_Seigen, Shusaku, Shusai, Dosaku, Hoensha]
+  # directories of international / non-Japanese events (approximate, used for the
+  # is_international flag and the Japanese-domestic-only robustness check)
+  international_dirs: [Samsung, LG, Chunlan, Ing, Fujitsu, Toyota, Mlily, Bailing, Limin, BC, AsianTV,
+                       Bingsheng, Xinao, Masters, Tianfu, WC, Tri, CJKVeterans, CJKMeijin, CJShuko,
+                       CJSuperGo, CJGoExchange, Champions, Zhonghuan, Nie_Weiping_Cup, Go_Seigen_Cup,
+                       KoreanStrongestF, Lakeside, Shinhan, ISenko, IAgon, IOkage, ITengen, IMeijin,
+                       IRyusei, Kirin, EastWest, Ibero, NKTw, Discovery]
+  # AI players (whole-word, case-insensitive). Every match is written to ai_matches.csv for review.
+  ai_names:
+    - AlphaGo
+    - Master
+    - Magister
+    - FineArt
+    - Fine Art
+    - Golaxy
+    - Leela
+    - Leela Zero
+    - KataGo
+    - Zen
+    - DeepZen
+    - DeepZenGo
+    - Handol
+    - CrazyStone
+    - Crazy Stone
+    - ELF OpenGo
+    - Jueyi
+    - 절예
+    - 絶芸
+    - 絕藝
+    - 星阵
+    - 星陣
+
+replay:
+  snap_at: [10, 20, 30, 50, 75, 100, 150]
+  pat_upto: 250
+  store_from_year: 2010
+
+workers: auto   # auto = os.cpu_count() - 1

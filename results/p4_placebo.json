@@ -1,0 +1,376 @@
+{
+  "design": {
+    "blocks": "A = b-5..b-3 (label 0), B = b..b+2 (label 1), b-2..b-1 dropped",
+    "ai_contrast": "b = 2018: 2013-2015 vs 2018-2020",
+    "clean_placebos": [
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2023
+    ],
+    "games_per_year": 494,
+    "min_moves": 150,
+    "years": [
+      1990,
+      2025
+    ],
+    "cv": "5-fold x 3 repeats, stratified by year",
+    "rule": "larger than ordinary drift at n if p_placebo <= 0.05 for both LR and RF"
+  },
+  "by_move": {
+    "10": {
+      "code": "larger",
+      "text": "10수째: AI 경계의 판별력이 위약 20개보다 모두 큼(LR 0.790, RF 0.893; 위약 최댓값 LR 0.661, RF 0.725)",
+      "p_placebo": {
+        "LR": 0.047619047619047616,
+        "RF": 0.047619047619047616
+      }
+    },
+    "20": {
+      "code": "larger",
+      "text": "20수째: AI 경계의 판별력이 위약 20개보다 모두 큼(LR 0.727, RF 0.786; 위약 최댓값 LR 0.633, RF 0.679)",
+      "p_placebo": {
+        "LR": 0.047619047619047616,
+        "RF": 0.047619047619047616
+      }
+    },
+    "30": {
+      "code": "larger",
+      "text": "30수째: AI 경계의 판별력이 위약 20개보다 모두 큼(LR 0.674, RF 0.710; 위약 최댓값 LR 0.621, RF 0.631)",
+      "p_placebo": {
+        "LR": 0.047619047619047616,
+        "RF": 0.047619047619047616
+      }
+    },
+    "50": {
+      "code": "larger",
+      "text": "50수째: AI 경계의 판별력이 위약 20개보다 모두 큼(LR 0.637, RF 0.629; 위약 최댓값 LR 0.599, RF 0.590)",
+      "p_placebo": {
+        "LR": 0.047619047619047616,
+        "RF": 0.047619047619047616
+      }
+    },
+    "75": {
+      "code": "larger",
+      "text": "75수째: AI 경계의 판별력이 위약 20개보다 모두 큼(LR 0.625, RF 0.610; 위약 최댓값 LR 0.572, RF 0.571)",
+      "p_placebo": {
+        "LR": 0.047619047619047616,
+        "RF": 0.047619047619047616
+      }
+    },
+    "100": {
+      "code": "larger",
+      "text": "100수째: AI 경계의 판별력이 위약 20개보다 모두 큼(LR 0.621, RF 0.602; 위약 최댓값 LR 0.561, RF 0.549)",
+      "p_placebo": {
+        "LR": 0.047619047619047616,
+        "RF": 0.047619047619047616
+      }
+    },
+    "150": {
+      "code": "larger",
+      "text": "150수째: AI 경계의 판별력이 위약 20개보다 모두 큼(LR 0.579, RF 0.539; 위약 최댓값 LR 0.545, RF 0.535)",
+      "p_placebo": {
+        "LR": 0.047619047619047616,
+        "RF": 0.047619047619047616
+      }
+    }
+  },
+  "F1": {
+    "auc_ai": 0.869893659710044,
+    "placebo_max": 0.7510918185776945,
+    "placebo_median": 0.7149866092481139,
+    "p_placebo": 0.047619047619047616
+  },
+  "tests": [
+    {
+      "features": "F1",
+      "model": "LR",
+      "pos": 8,
+      "auc_ai": 0.869893659710044,
+      "ai_lo": 0.8565462384903594,
+      "ai_hi": 0.8832410809297285,
+      "n_placebo": 20,
+      "placebo_median": 0.7149866092481139,
+      "placebo_max": 0.7510918185776945,
+      "placebo_max_contrast": "b2011",
+      "placebo_min": 0.6597990504628923,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.11880184113234948,
+      "excess_over_median": 0.1549070504619301
+    },
+    {
+      "features": "F2+F3",
+      "model": "LR",
+      "pos": 10,
+      "auc_ai": 0.7899756446225372,
+      "ai_lo": 0.7791410953992004,
+      "ai_hi": 0.800810193845874,
+      "n_placebo": 20,
+      "placebo_median": 0.6214443803898778,
+      "placebo_max": 0.6612120415227759,
+      "placebo_max_contrast": "b1996",
+      "placebo_min": 0.5772313093782021,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.12876360309976131,
+      "excess_over_median": 0.1685312642326594
+    },
+    {
+      "features": "F2+F3",
+      "model": "LR",
+      "pos": 20,
+      "auc_ai": 0.7272892486734295,
+      "ai_lo": 0.7032150578242979,
+      "ai_hi": 0.751363439522561,
+      "n_placebo": 20,
+      "placebo_median": 0.5874007562281776,
+      "placebo_max": 0.6325977184169272,
+      "placebo_max_contrast": "b1996",
+      "placebo_min": 0.5532677845740909,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.09469153025650223,
+      "excess_over_median": 0.13988849244525192
+    },
+    {
+      "features": "F2+F3",
+      "model": "LR",
+      "pos": 30,
+      "auc_ai": 0.6739584371222789,
+      "ai_lo": 0.6473464121351653,
+      "ai_hi": 0.7005704621093924,
+      "n_placebo": 20,
+      "placebo_median": 0.5721694693520545,
+      "placebo_max": 0.6210069610970511,
+      "placebo_max_contrast": "b1997",
+      "placebo_min": 0.5298758350029537,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.05295147602522776,
+      "excess_over_median": 0.10178896777022439
+    },
+    {
+      "features": "F2+F3",
+      "model": "LR",
+      "pos": 50,
+      "auc_ai": 0.6368273923641158,
+      "ai_lo": 0.6112675337400065,
+      "ai_hi": 0.662387250988225,
+      "n_placebo": 20,
+      "placebo_median": 0.5601296115414683,
+      "placebo_max": 0.5989586510138312,
+      "placebo_max_contrast": "b1997",
+      "placebo_min": 0.5324861867517235,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.03786874135028462,
+      "excess_over_median": 0.07669778082264744
+    },
+    {
+      "features": "F2+F3",
+      "model": "LR",
+      "pos": 75,
+      "auc_ai": 0.6252460267149531,
+      "ai_lo": 0.5986264241325969,
+      "ai_hi": 0.6518656292973093,
+      "n_placebo": 20,
+      "placebo_median": 0.5422852462118,
+      "placebo_max": 0.5721279889635745,
+      "placebo_max_contrast": "b1997",
+      "placebo_min": 0.5141555329899924,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.05311803775137858,
+      "excess_over_median": 0.08296078050315314
+    },
+    {
+      "features": "F2+F3",
+      "model": "LR",
+      "pos": 100,
+      "auc_ai": 0.6208452443198206,
+      "ai_lo": 0.599698077882838,
+      "ai_hi": 0.6419924107568031,
+      "n_placebo": 20,
+      "placebo_median": 0.5345741709866003,
+      "placebo_max": 0.5605790987547744,
+      "placebo_max_contrast": "b2005",
+      "placebo_min": 0.5090906298395036,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.06026614556504617,
+      "excess_over_median": 0.08627107333322026
+    },
+    {
+      "features": "F2+F3",
+      "model": "LR",
+      "pos": 150,
+      "auc_ai": 0.5786718819487182,
+      "ai_lo": 0.555913571011331,
+      "ai_hi": 0.6014301928861054,
+      "n_placebo": 20,
+      "placebo_median": 0.522604421405956,
+      "placebo_max": 0.5448289018953434,
+      "placebo_max_contrast": "b1997",
+      "placebo_min": 0.5002025187554467,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.03384298005337483,
+      "excess_over_median": 0.05606746054276224
+    },
+    {
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 10,
+      "auc_ai": 0.8931419362351566,
+      "ai_lo": 0.8798765015910319,
+      "ai_hi": 0.9064073708792812,
+      "n_placebo": 20,
+      "placebo_median": 0.6685848783139878,
+      "placebo_max": 0.7250789359178998,
+      "placebo_max_contrast": "b1997",
+      "placebo_min": 0.6414796604548857,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.16806300031725674,
+      "excess_over_median": 0.22455705792116876
+    },
+    {
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 20,
+      "auc_ai": 0.7855368504097319,
+      "ai_lo": 0.7576846388674024,
+      "ai_hi": 0.8133890619520613,
+      "n_placebo": 20,
+      "placebo_median": 0.6138594218255236,
+      "placebo_max": 0.6787868222613987,
+      "placebo_max_contrast": "b1996",
+      "placebo_min": 0.582769731724534,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.10675002814833312,
+      "excess_over_median": 0.1716774285842083
+    },
+    {
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 30,
+      "auc_ai": 0.71012310461463,
+      "ai_lo": 0.6885651443430707,
+      "ai_hi": 0.7316810648861893,
+      "n_placebo": 20,
+      "placebo_median": 0.5717255990065532,
+      "placebo_max": 0.6310055291552465,
+      "placebo_max_contrast": "b1996",
+      "placebo_min": 0.5205428142575035,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.07911757545938347,
+      "excess_over_median": 0.13839750560807684
+    },
+    {
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 50,
+      "auc_ai": 0.6292958276715339,
+      "ai_lo": 0.6050550348801841,
+      "ai_hi": 0.6535366204628837,
+      "n_placebo": 20,
+      "placebo_median": 0.5439493781237511,
+      "placebo_max": 0.5904183497827565,
+      "placebo_max_contrast": "b1996",
+      "placebo_min": 0.516094466320455,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.03887747788877738,
+      "excess_over_median": 0.08534644954778281
+    },
+    {
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 75,
+      "auc_ai": 0.6099470631391536,
+      "ai_lo": 0.5884319847222463,
+      "ai_hi": 0.6314621415560608,
+      "n_placebo": 20,
+      "placebo_median": 0.5265745680160094,
+      "placebo_max": 0.5710036331376419,
+      "placebo_max_contrast": "b1997",
+      "placebo_min": 0.5036368665450872,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.03894343000151168,
+      "excess_over_median": 0.08337249512314415
+    },
+    {
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 100,
+      "auc_ai": 0.6023001879640297,
+      "ai_lo": 0.5882390466589253,
+      "ai_hi": 0.6163613292691341,
+      "n_placebo": 20,
+      "placebo_median": 0.5292343524677421,
+      "placebo_max": 0.5492677208330362,
+      "placebo_max_contrast": "b1998",
+      "placebo_min": 0.49961050932802337,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.05303246713099352,
+      "excess_over_median": 0.07306583549628765
+    },
+    {
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 150,
+      "auc_ai": 0.5394219013569296,
+      "ai_lo": 0.5270132795909378,
+      "ai_hi": 0.5518305231229214,
+      "n_placebo": 20,
+      "placebo_median": 0.5139803510495601,
+      "placebo_max": 0.5352170992655226,
+      "placebo_max_contrast": "b1998",
+      "placebo_min": 0.4813390607027994,
+      "n_placebo_ge_ai": 0,
+      "p_placebo": 0.047619047619047616,
+      "excess_over_max": 0.004204802091406945,
+      "excess_over_median": 0.025441550307369498
+    }
+  ],
+  "extra_contrasts_n10": {
+    "adjacent_post": {
+      "A": "2020-2022",
+      "B": "2023-2025",
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 10,
+      "auc": 0.5627204849944963
+    },
+    "adjacent_pre": {
+      "A": "2010-2012",
+      "B": "2013-2015",
+      "features": "F2+F3",
+      "model": "RF",
+      "pos": 10,
+      "auc": 0.6189409427403778
+    }
+  },
+  "seconds": 2007.7
+}

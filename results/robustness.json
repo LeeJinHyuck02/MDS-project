@@ -1,0 +1,339 @@
+{
+  "verdicts": [
+    {
+      "hypothesis": "H1",
+      "condition": "baseline",
+      "condition_label": "기준(전체 데이터, 본 분석 설정)",
+      "N": 1032,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 6"
+    },
+    {
+      "hypothesis": "H1",
+      "condition": "japan_domestic",
+      "condition_label": "일본 국내 기전만",
+      "N": 792,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 6"
+    },
+    {
+      "hypothesis": "H1",
+      "condition": "komi_6.5",
+      "condition_label": "덤 6.5만",
+      "N": 904,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 6"
+    },
+    {
+      "hypothesis": "H1",
+      "condition": "players_both_eras",
+      "condition_label": "두 시대 모두 20국 이상 둔 기사끼리의 대국",
+      "N": 444,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 5"
+    },
+    {
+      "hypothesis": "H1",
+      "condition": "common_collections",
+      "condition_label": "두 시대 공통 기전만",
+      "N": 899,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 6"
+    },
+    {
+      "hypothesis": "H1",
+      "condition": "rank_pro_confirmed",
+      "condition_label": "두 대국자 모두 프로 단위 확인",
+      "N": 956,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 6"
+    },
+    {
+      "hypothesis": "H1",
+      "condition": "N_500",
+      "condition_label": "연도별 표본 N = 500",
+      "N": 500,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 5"
+    },
+    {
+      "hypothesis": "H1",
+      "condition": "N_1000",
+      "condition_label": "연도별 표본 N = 1,000",
+      "N": 1000,
+      "verdict": "mixed",
+      "verdict_text": "일부 깊이에서만 지지됨: 4번째 수는 다양성이 줄었지만, 2·3·5번째 수는 오히려 늘었음",
+      "verdict_changed": false,
+      "note": "k* = 6"
+    },
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "baseline",
+      "condition_label": "기준(전체 데이터, 본 분석 설정)",
+      "N": 1032,
+      "verdict": "rejected (no change)",
+      "verdict_text": "지지되지 않음: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 유의한 변화가 없음",
+      "verdict_changed": false,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "japan_domestic",
+      "condition_label": "일본 국내 기전만",
+      "N": 792,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 다양화 방향의 변화만 유의함",
+      "verdict_changed": true,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "rank_pro_confirmed",
+      "condition_label": "두 대국자 모두 프로 단위 확인",
+      "N": 956,
+      "verdict": "rejected (no change)",
+      "verdict_text": "지지되지 않음: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 유의한 변화가 없음",
+      "verdict_changed": false,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "N_500",
+      "condition_label": "연도별 표본 N = 500",
+      "N": 500,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 다양화 방향의 변화만 유의함",
+      "verdict_changed": true,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "N_1000",
+      "condition_label": "연도별 표본 N = 1,000",
+      "N": 1000,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 다양화 방향의 변화만 유의함",
+      "verdict_changed": true,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "baseline",
+      "condition_label": "기준(전체 데이터, 본 분석 설정)",
+      "N": NaN,
+      "verdict": "changed (family tests only)",
+      "verdict_text": "분포 전체 비교(에너지 검정)는 이 조건에서 하지 않음. 평균 위상 구조는 Betti 곡선 4/4개, 요약량 4/12개가 유의하게 바뀜",
+      "verdict_changed": false,
+      "note": "pre 8,590국, post 16,380국"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "japan_domestic",
+      "condition_label": "일본 국내 기전만",
+      "N": NaN,
+      "verdict": "mixed",
+      "verdict_text": "분포 전체 비교(에너지 검정)는 유의하지 않음(p = 0.215). 평균 위상 구조는 Betti 곡선 4/4개, 요약량 4/12개가 유의하게 바뀜",
+      "verdict_changed": false,
+      "note": "pre 6,279국, post 12,730국"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "rank_pro_confirmed",
+      "condition_label": "두 대국자 모두 프로 단위 확인",
+      "N": NaN,
+      "verdict": "primary significant",
+      "verdict_text": "분포 전체 비교(에너지 검정)가 유의함(p = 0.026; 이 조건에서는 σ·경계 민감도 검정을 하지 않음). 평균 위상 구조는 Betti 곡선 4/4개, 요약량 4/12개가 유의하게 바뀜",
+      "verdict_changed": true,
+      "note": "pre 8,128국, post 16,046국"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "tau_1.0",
+      "condition_label": "막대 길이 기준 τ = 1.0",
+      "N": NaN,
+      "verdict": "changed (family tests only)",
+      "verdict_text": "분포 전체 비교(에너지 검정)는 이 조건에서 하지 않음. 평균 위상 구조는 Betti 곡선 4/4개, 요약량 6/12개가 유의하게 바뀜",
+      "verdict_changed": false,
+      "note": "pre 8,590국, post 16,380국"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "boundary_2016",
+      "condition_label": "시대 경계 2016(post = 2016–T)",
+      "N": NaN,
+      "verdict": "changed (family tests only)",
+      "verdict_text": "분포 전체 비교(에너지 검정)는 이 조건에서 하지 않음. 평균 위상 구조는 Betti 곡선 4/4개, 요약량 2/12개가 유의하게 바뀜",
+      "verdict_changed": false,
+      "note": "pre 8,590국, post 20,428국"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "boundary_2017",
+      "condition_label": "시대 경계 2017(post = 2017–T)",
+      "N": NaN,
+      "verdict": "changed (family tests only)",
+      "verdict_text": "분포 전체 비교(에너지 검정)는 이 조건에서 하지 않음. 평균 위상 구조는 Betti 곡선 4/4개, 요약량 3/12개가 유의하게 바뀜",
+      "verdict_changed": false,
+      "note": "pre 8,590국, post 18,336국"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "sigma_1",
+      "condition_label": "영향력 폭 σ = 1.0",
+      "N": NaN,
+      "verdict": "changed (family tests only)",
+      "verdict_text": "분포 전체 비교(에너지 검정)는 이 조건에서 하지 않음. 평균 위상 구조는 Betti 곡선 4/4개, 요약량 10/12개가 유의하게 바뀜",
+      "verdict_changed": false,
+      "note": "pre 8,590국, post 16,380국"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "sigma_2",
+      "condition_label": "영향력 폭 σ = 2.0",
+      "N": NaN,
+      "verdict": "changed (family tests only)",
+      "verdict_text": "분포 전체 비교(에너지 검정)는 이 조건에서 하지 않음. 평균 위상 구조는 Betti 곡선 4/4개, 요약량 6/12개가 유의하게 바뀜",
+      "verdict_changed": false,
+      "note": "pre 8,590국, post 16,380국"
+    },
+    {
+      "hypothesis": "H4",
+      "condition": "baseline",
+      "condition_label": "기준(전체 데이터, 본 분석 설정)",
+      "N": NaN,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 시대 판별 정확도는 10수째에서 가장 높고(AUC LR 0.826, RF 0.952), 150수째보다 유의하게 높음",
+      "verdict_changed": false,
+      "note": "pre 6,666국, post 6,666국, 5-fold 1회"
+    },
+    {
+      "hypothesis": "H4",
+      "condition": "japan_domestic",
+      "condition_label": "일본 국내 기전만",
+      "N": NaN,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 시대 판별 정확도는 10수째에서 가장 높고(AUC LR 0.813, RF 0.937), 150수째보다 유의하게 높음",
+      "verdict_changed": false,
+      "note": "pre 5,064국, post 5,064국, 5-fold 1회"
+    },
+    {
+      "hypothesis": "H4",
+      "condition": "players_both_eras",
+      "condition_label": "두 시대 모두 20국 이상 둔 기사끼리의 대국",
+      "N": NaN,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 시대 판별 정확도는 10수째에서 가장 높고(AUC LR 0.834, RF 0.949), 150수째보다 유의하게 높음",
+      "verdict_changed": false,
+      "note": "pre 3,852국, post 3,852국, 5-fold 1회"
+    },
+    {
+      "hypothesis": "H4",
+      "condition": "rank_pro_confirmed",
+      "condition_label": "두 대국자 모두 프로 단위 확인",
+      "N": NaN,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 시대 판별 정확도는 10수째에서 가장 높고(AUC LR 0.832, RF 0.953), 150수째보다 유의하게 높음",
+      "verdict_changed": false,
+      "note": "pre 6,318국, post 6,318국, 5-fold 1회"
+    },
+    {
+      "hypothesis": "H4",
+      "condition": "boundary_2016",
+      "condition_label": "시대 경계 2016(post = 2016–T)",
+      "N": NaN,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 시대 판별 정확도는 10수째에서 가장 높고(AUC LR 0.777, RF 0.885), 150수째보다 유의하게 높음",
+      "verdict_changed": false,
+      "note": "pre 6,666국, post 6,666국, 5-fold 1회"
+    },
+    {
+      "hypothesis": "H4",
+      "condition": "boundary_2017",
+      "condition_label": "시대 경계 2017(post = 2017–T)",
+      "N": NaN,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 시대 판별 정확도는 10수째에서 가장 높고(AUC LR 0.798, RF 0.922), 150수째보다 유의하게 높음",
+      "verdict_changed": false,
+      "note": "pre 6,666국, post 6,666국, 5-fold 1회"
+    }
+  ],
+  "flips": [],
+  "verdict_changes": [
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "japan_domestic",
+      "condition_label": "일본 국내 기전만",
+      "N": 792.0,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 다양화 방향의 변화만 유의함",
+      "verdict_changed": true,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "N_500",
+      "condition_label": "연도별 표본 N = 500",
+      "N": 500.0,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 다양화 방향의 변화만 유의함",
+      "verdict_changed": true,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H2 (P2a)",
+      "condition": "N_1000",
+      "condition_label": "연도별 표본 N = 1,000",
+      "N": 1000.0,
+      "verdict": "supported",
+      "verdict_text": "지지됨: 신뢰할 수 있는 가장 깊은 수순(k = 6)에서 다양화 방향의 변화만 유의함",
+      "verdict_changed": true,
+      "note": "신뢰 가능 k = [4, 6]"
+    },
+    {
+      "hypothesis": "H3",
+      "condition": "rank_pro_confirmed",
+      "condition_label": "두 대국자 모두 프로 단위 확인",
+      "N": NaN,
+      "verdict": "primary significant",
+      "verdict_text": "분포 전체 비교(에너지 검정)가 유의함(p = 0.026; 이 조건에서는 σ·경계 민감도 검정을 하지 않음). 평균 위상 구조는 Betti 곡선 4/4개, 요약량 4/12개가 유의하게 바뀜",
+      "verdict_changed": true,
+      "note": "pre 8,128국, post 16,046국"
+    }
+  ],
+  "status_counts": {
+    "H1": {
+      "결론 유지": 46,
+      "이 조건에서는 신뢰할 수 없는 깊이": 2
+    },
+    "H2": {
+      "결론 유지": 15,
+      "본 분석에서는 유의하지 않았으나 이 조건에서 유의(증가)": 3,
+      "같은 방향이지만 유의하지 않음": 2
+    },
+    "H3": {
+      "결론 유지": 108,
+      "본 분석에서는 유의하지 않았으나 이 조건에서 유의(감소)": 12,
+      "같은 방향이지만 유의하지 않음": 7,
+      "본 분석에서는 유의하지 않았으나 이 조건에서 유의(증가)": 3
+    },
+    "H4": {
+      "기술값": 84,
+      "결론 유지": 12
+    }
+  },
+  "seconds": 4.2
+}

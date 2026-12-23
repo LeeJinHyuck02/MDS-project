@@ -1,0 +1,27 @@
+game_id,path,year,event,black,white,matched
+73b99d57b735b558,games/Cho_Chikun/2016-11-19.sgf,2016.0,3-game match Cho Chikun vs Deep Zen,Cho Chikun,Deep Zen,Zen
+c8234d91c7cf08fa,games/Cho_Chikun/2016-11-20.sgf,2016.0,3-game match Cho Chikun vs Deep Zen,Deep Zen,Cho Chikun,Zen
+a095df6e9e022386,games/Cho_Chikun/2016-11-23.sgf,2016.0,3-game match Cho Chikun vs Deep Zen,Cho Chikun,Deep Zen,Zen
+b82621914806e0d1,games/Cho_Chikun/2018-04-07.sgf,2018.0,DeepZenGo retirement match,DeepZenGo,Cho Chikun,DeepZenGo
+210de1783cd58a2e,games/Densei/5_1.sgf,2017.0,5th Densei match,Ichiriki Ryo,DeepZenGo,DeepZenGo
+4ec2d73b4ea1ac0c,games/Densei/5_2.sgf,2017.0,5th Densei match,FineArt,Ichiriki Ryo,FineArt
+ba33674040635d40,games/KK/KKZen/2-1-2.sgf,2018.0,2018 Overthrow Zen!,Seto Taiki,Zen,Zen
+a3a46e8898f34a57,games/KK/KKZen/2-1-3.sgf,2018.0,2018 Overthrow Zen!,Ha Youngil,Zen,Zen
+f9e909664cf8371c,games/KK/KKZen/2-1-4.sgf,2018.0,2018 Overthrow Zen!,Abe Yoshiki,Zen,Zen
+c84629447142488f,games/KK/KKZen/2-1-5.sgf,2018.0,2018 Overthrow Zen!,Furuya Yutaka,Zen,Zen
+a7fbcf992ee24544,games/KK/KKZen/2-1-6.sgf,2018.0,2018 Overthrow Zen!,Taguchi Misei,Zen,Zen
+908cfe0a19420d3d,games/KK/KKZen/Zen-1-6.sgf,2018.0,2018 Overthrow Zen!,Zen,Seto Taiki,Zen
+ed546804be43a7e6,games/KK/KKZen/Zen-2-6.sgf,2018.0,2018 Overthrow Zen!,Zen,Ha Youngil,Zen
+21854df2ddc8bad6,games/KK/KKZen/Zen-3-1-3.sgf,2019.0,2018 Overthrow Zen!,Ha Youngil,Zen,Zen
+ca4ed8b188af161f,games/KK/KKZen/Zen-3-2-3.sgf,2019.0,2018 Overthrow Zen!,Furuya Yutaka,Zen,Zen
+3b0d9a024f7b3c22,games/KK/KKZen/Zen-3-3-4.sgf,2019.0,2018 Overthrow Zen!,Zen,Seto Taiki,Zen
+24d6153bc37dfd88,games/KK/KKZen/Zen-3-3-5.sgf,2019.0,2018 Overthrow Zen!,Ono Ayako,Zen,Zen
+bbbb5bad8886b945,games/KK/KKZen/Zen-3-3-6.sgf,2019.0,2018 Overthrow Zen!,Tsuji Shigehito,Zen,Zen
+d136ab66c1462980,games/KK/KKZen/Zen-3-6.sgf,2018.0,2018 Overthrow Zen!,Zen,Abe Yoshiki,Zen
+1dafdcd0b796ed3a,games/KK/KKZen/Zen-4-6.sgf,2018.0,2018 Overthrow Zen!,Zen,Francis Meyer,Zen
+766091e38354e25d,games/KK/KKZen/Zen-5-6.sgf,2018.0,2018 Overthrow Zen!,Inaba Karin,Zen,Zen
+e64ed4697303387b,games/Mlily/03/16.sgf,2017.0,3rd Mlily Cup,Shin Minjun,DeepZenGo,DeepZenGo
+02b64b8b0b9234bf,games/Mlily/03/45.sgf,2017.0,3rd Mlily Cup,DeepZenGo,Wang Haoyang,DeepZenGo
+d26fdc1aa30b9ef8,games/WC/2017/1.sgf,2017.0,World Go Championship 2017,Mi Yuting,DeepZenGo,DeepZenGo
+45a97a645fd63a93,games/WC/2017/4.sgf,2017.0,World Go Championship 2017,Park Junghwan,DeepZenGo,DeepZenGo
+bcef354eda485621,games/WC/2017/6.sgf,2017.0,World Go Championship 2017,DeepZenGo,Iyama Yuta,DeepZenGo

@@ -1,0 +1,144 @@
+property,value,count
+BR,9p,615
+BR,7p,221
+BR,8p,166
+BR,5p,152
+BR,6p,150
+BR,4p,127
+BR,1p,108
+BR,2p,96
+BR,3p,83
+BR,4d,19
+BR,5d,14
+BR,6d,12
+BR,9d,10
+BR,ama,7
+BR,8d,6
+BR,3d,6
+BR,7d,6
+BR,Judan,5
+BR,Tengen,5
+BR,"9p, Meijin",5
+BR,"9p, 25th Honinbo",4
+BR,"9p, Kisei",4
+BR,"9p, Honinbo",3
+BR,Oza,3
+BR,Kisei,3
+BR,"9p, Gosei",3
+BR,Meijin,3
+BR,Gosei,3
+BR,Women's Kisei,2
+BR,"5p, Women's Kakusei",2
+BR,25th Honinbo,2
+BR,5d ama,2
+BR,1p & 9p,2
+BR,7d ama,2
+BR,"9p, Judan",2
+BR,2d,2
+BR,"5p, Women's Honinbo",2
+BR,"9p, Oza",2
+BR,6d ama,2
+BR,2p & 9p,2
+WR,9p,588
+WR,7p,247
+WR,8p,210
+WR,6p,185
+WR,5p,132
+WR,4p,107
+WR,3p,79
+WR,1p,76
+WR,2p,68
+WR,5d,17
+WR,6d,14
+WR,8d,13
+WR,7d,12
+WR,Meijin,10
+WR,9d,9
+WR,Oza,9
+WR,Tengen,7
+WR,ama,7
+WR,Kisei,5
+WR,6d ama,5
+WR,4d,5
+WR,"9p, Honinbo",4
+WR,"9p, Oza",4
+WR,"9p, Judan",4
+WR,"9p, Gosei",4
+WR,"9p, Meijin",4
+WR,"9p, Kisei",3
+WR,"9p, Honorary Gosei",3
+WR,insei,3
+WR,Honinbo,3
+WR,Gosei,3
+WR,Women's Honinbo,2
+WR,"5p, Women's Meijin",2
+WR,Women's Kisei,2
+WR,Women's Saikyo,2
+WR,"9p, Honorary Kisei",2
+WR,"9p, 25th Honinbo",2
+WR,25th Honinbo,2
+WR,Honorary Meijin,2
+WR,Honorary Kisei,2
+KM,6.5,840
+KM,5.5,548
+KM,0,271
+KM,4.5,100
+KM,7.5,70
+KM,5,66
+KM,8,4
+KM,4,3
+KM,-6,1
+KM,7,1
+EV_root,Oteai,190
+EV_root,Honinbo,111
+EV_root,Judan,105
+EV_root,Kisei,97
+EV_root,Meijin,85
+EV_root,Oza,83
+EV_root,Tengen,82
+EV_root,Gosei,66
+EV_root,Samsung Cup,60
+EV_root,NHK Cup,58
+EV_root,LG Cup,37
+EV_root,Shinjin-O,34
+EV_root,Old Meijin,34
+EV_root,Pro Best Ten,31
+EV_root,Women's Meijin,30
+EV_root,Prime Minister's Cup,24
+EV_root,Fujitsu Cup,24
+EV_root,Japan-China Go Exchange,24
+EV_root,Agon-Kiriyama Cup,23
+EV_root,Nihon Ki-in Championship,21
+EV_root,Chunlan Cup,19
+EV_root,Women's Honinbo,19
+EV_root,Ryusei D,18
+EV_root,SGW Cup,14
+EV_root,Hayago Championship,14
+EV_root,Ryusei A,14
+EV_root,Hoensha game,14
+EV_root,All Japan #,13
+EV_root,-game match,13
+EV_root,Globis Cup,13
+EV_root,Meijin Title,12
+EV_root,Mlily Cup,12
+EV_root,Fox game,12
+EV_root,Castle Game,12
+EV_root,Discovery Cup,11
+EV_root,Ryusei,10
+EV_root,Ryusei C,10
+EV_root,Women's Kisei,9
+EV_root,Hiroshima-Aluminum Cup,9
+EV_root,Ryusei B,9
+RU,Chinese,58
+RU,Japanese,5
+RU,Uchikomi,4
+RU,Free handicap placement,1
+RU,Ing,1
+RU,Pair go,1
+HA,2,21
+HA,5,2
+HA,3,2
+HA,4,1
+SZ,19,23
+SZ,9,11
+SZ,13,2
